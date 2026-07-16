@@ -1,11 +1,15 @@
 # kaiser
 
+## Live
+
+- **Production:** https://kaiser.menhir-holdings.com
+- **Repo:** https://github.com/menhir-holdings/kaiser
+
 Music preview console for Menhir game stems. Hidden deploy — not listed on the stonehenge portal.
 
 ## Local
 
 ```bash
-cd kaiser
 npm install
 npm run dev
 ```
