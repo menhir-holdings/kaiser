@@ -7,6 +7,8 @@
 
 Music preview console for Menhir game stems. Hidden deploy — not listed on the stonehenge portal.
 
+- **Linear:** [MT-96](https://linear.app/menhir-holdings/issue/MT-96/kaiser-preview-ui-on-kaisermenhir-holdingscom) — authoritative SoT; see [STATUS.md](./STATUS.md)
+
 ## Local
 
 ```bash
