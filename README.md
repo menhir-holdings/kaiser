@@ -50,3 +50,8 @@ Expected OGG paths (relative to project folder):
 - `audio/sfx/level_complete.ogg`
 
 `accent` is always synthesized at runtime.
+
+
+## License
+
+All Rights Reserved © Menhir Holdings
