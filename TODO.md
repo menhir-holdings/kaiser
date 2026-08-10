@@ -9,7 +9,7 @@ Ironclad SoT: `STATUS.md`, `TODO.md`, README Linear link.
 ## Backlog
 
 - Register additional Kaiser projects in `src/main.ts` `PROJECTS` when stems land
-- Sync OGG stems from `Menhir Holdings/Music/Kaiser` export pipeline
+- Sync OGG stems from `Menhir Holdings/Audio/Kaiser/composition` export pipeline
 
 ## Shipped (reference)
 
