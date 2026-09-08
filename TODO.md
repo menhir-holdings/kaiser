@@ -1,17 +1,16 @@
 # TODO List
 
-Linear is authoritative: [MT-96](https://linear.app/menhir-holdings/issue/MT-96/kaiser-preview-ui-on-kaisermenhir-holdingscom). This file mirrors open work for repo readers.
+Linear is authoritative: [Kaiser](https://linear.app/menhir-holdings/project/kaiser-52a5e0af0c4e).
 
-## In flight — MT-96 (In Progress)
+## In review
 
-Ironclad SoT: `STATUS.md`, `TODO.md`, README Linear link.
+- [MT-168](https://linear.app/menhir-holdings/issue/MT-168) — composition path docs — [kaiser#3](https://github.com/menhir-holdings/kaiser/pull/3)
 
 ## Backlog
 
 - Register additional Kaiser projects in `src/main.ts` `PROJECTS` when stems land
-- Sync OGG stems from `Menhir Holdings/Audio/Kaiser/composition` export pipeline
+- Sync OGG stems from `Menhir Holdings/Audio/Kaiser/composition`
 
-## Shipped (reference)
+## Shipped
 
-- Preview UI: project picker, stems, level mixes, level_complete SFX
-- Live: https://kaiser.menhir-holdings.com
+- Preview UI + live: https://kaiser.menhir-holdings.com ([MT-96](https://linear.app/menhir-holdings/issue/MT-96))
