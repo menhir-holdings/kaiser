@@ -9,7 +9,7 @@ Linear is authoritative: [Kaiser](https://linear.app/menhir-holdings/project/kai
 ## Backlog
 
 - Register additional Kaiser projects in `src/main.ts` `PROJECTS` when stems land
-- Sync OGG stems from `Menhir Holdings/Audio/Kaiser/composition`
+- Sync OGG stems from `personal/Stonehenge/Audio/Kaiser/composition`
 
 ## Shipped
 

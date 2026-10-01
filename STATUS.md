@@ -2,7 +2,7 @@
 
 **As of:** 2026-09-08  
 **SoT:** [Linear — Kaiser](https://linear.app/menhir-holdings/project/kaiser-52a5e0af0c4e) (Completed)  
-**Checkout:** `Menhir Holdings/Audio/Kaiser/` (`composition/` + `console/` + `shared/`)
+**Checkout:** `personal/Stonehenge/Audio/Kaiser/` (`composition/` + `console/` + `shared/`)
 
 ## Shipped
 
