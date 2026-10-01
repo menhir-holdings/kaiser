@@ -1,10 +1,10 @@
 # TODO List
 
-Linear is authoritative: [Kaiser](https://linear.app/menhir-holdings/project/kaiser-52a5e0af0c4e).
+Linear is authoritative: Kaiser.
 
 ## In review
 
-- [MT-168](https://linear.app/menhir-holdings/issue/MT-168) — composition path docs — [kaiser#3](https://github.com/menhir-holdings/kaiser/pull/3)
+- MT-168 — composition path docs — [kaiser#3](https://github.com/ledoit/kaiser-console/pull/3)
 
 ## Backlog
 
@@ -13,4 +13,4 @@ Linear is authoritative: [Kaiser](https://linear.app/menhir-holdings/project/kai
 
 ## Shipped
 
-- Preview UI + live: https://kaiser.menhir-holdings.com ([MT-96](https://linear.app/menhir-holdings/issue/MT-96))
+- Preview UI + live: https://kaiser.koalasalmon.com (MT-96)
